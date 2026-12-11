@@ -1,0 +1,34 @@
+.grid-container {
+
+    height:800px;
+    width:1200px;
+    border: solid black 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-item {
+
+    
+    height: 200px;
+    width: 200px;
+    border: solid black 2px;
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.btn {
+
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    text-align: end;
+}
+
+#random {
+
+    display:flex;
+    justify-content: center;
+}
